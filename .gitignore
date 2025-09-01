@@ -1,0 +1,5 @@
+pycore-env/
+__pycache__/
+*.pyc
+*.png
+*.csv
